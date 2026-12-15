@@ -1,41 +1,59 @@
 # SuperCalc Reader for Windows
 
-Open a SuperCalc 5.5 A worksheet, change its input values and export a working Excel file. This independent Windows application runs locally without Excel or the original SuperCalc software.
+Open old SuperCalc 5.5 A `.CAL` files, edit numeric inputs and convert worksheets to Excel (`.xlsx`). **Supported formulas stay live in Excel**, so changing a quantity or price updates the totals.
+
+SuperCalc Reader runs locally on Windows. You can open, recalculate and export a worksheet without installing Excel or the original SuperCalc software.
+
+[English website](https://vigg0221.github.io/SuperCalc-Reader/) · [Dansk hjemmeside](https://vigg0221.github.io/SuperCalc-Reader/da.html) · [Dansk vejledning nedenfor](#dansk)
 
 ## Download v1.1
 
 | Language | Windows ZIP | Guide |
 |---|---|---|
-| English | [Download English edition](https://github.com/vigg0221/SuperCalc-Reader/releases/download/v1.1/SuperCalc-1.1-Windows-EN.zip) | [Getting started](docs/Getting%20started.txt) |
+| English | [Download the English edition](https://github.com/vigg0221/SuperCalc-Reader/releases/download/v1.1/SuperCalc-1.1-Windows-EN.zip) | [Getting started](docs/Getting%20started.txt) |
 | Dansk | [Hent den danske udgave](https://github.com/vigg0221/SuperCalc-Reader/releases/download/v1.1/SuperCalc-1.1-Windows-DA.zip) | [Start her](docs/Start%20her.txt) |
 
-Each ZIP includes a Windows executable and a guide. The language setting affects the interface and number formatting. Your worksheet keeps its original text.
+Each ZIP includes the app and a guide. The two editions use different menus, number formats and date formats. Your worksheet text stays in its original language.
 
-![An example stationery order with blue input cells, green calculated totals and the selected SUM formula](docs/screenshot.png)
+![SuperCalc Reader showing a sample stationery order with blue inputs, green totals and a selected SUM formula](docs/screenshot.png)
 
-*The example above uses fictional data. Selecting a calculated cell shows its formula at the top.*
+*Select a green cell to see its formula above the worksheet. The example uses fictional data.*
 
-## Open your first worksheet
+## Open a .CAL file and convert it to Excel
 
-1. Extract the ZIP to a folder you plan to keep. Open `SuperCalc-EN.exe` for English or `SuperCalc.exe` for Danish.
-2. Select **Open file** or drag a `.CAL` file into the window. To open files by double-clicking, choose **Associate .CAL** and confirm the default app in Windows if prompted.
+1. Extract the English ZIP to a folder you plan to keep. Run `SuperCalc-EN.exe`.
+2. Select **Open file** or drag a worksheet into the window. To open files by double-clicking, choose **Associate .CAL** and confirm your choice in Windows if prompted.
 3. Edit a **blue** number and press **Enter**. **Green** cells recalculate. Use **Undo** to reverse an edit.
-4. Choose **Save workbook** to reopen your working copy later, or **Export to Excel** to create an `.xlsx` file with supported formulas. The original `.CAL` file stays unchanged.
+4. Choose **Export to Excel** to create an `.xlsx` file or **Save workbook** to reopen a `.scark` working copy in SuperCalc Reader. The original `.CAL` file stays unchanged.
 
-## Compatibility and privacy
+### Compatibility and privacy
 
-- Tested with SuperCalc 5.5 A worksheets using the `SuperCalc90c` header. Earlier formats and unrelated files with the same extension may not open.
-- **Orange cells** may have missing data or retain old results. Check these cells, dependent formulas, dates and totals against a known result before relying on them. Formatting can differ from the original.
-- A `.scark` working copy contains **the entire original worksheet**, even after you edit values. Do not post confidential files in public issues. Use fictional data to illustrate problems.
-- The Windows builds are unsigned. Follow your organisation’s software policy if Windows displays a warning.
+- The reader recognises the `SuperCalc90c` header and has been tested with SuperCalc 5.5 A. Other `.CAL` formats may not open.
+- Supported calculations include arithmetic, cell references, range sums and rounding. **Orange cells** may have missing data or old results. Check dependent totals and dates before relying on them. Formatting may differ from the original.
+- A `.scark` file contains **the entire original worksheet**, even after you edit values. Use fictional data when reporting a problem publicly.
+- Both Windows editions are unsigned. Follow your organisation’s software policy if Windows displays a warning.
 
 ## Dansk
 
-Pak ZIP-filen ud, og åbn `SuperCalc.exe`. Vælg **Åbn fil**, eller træk et regneark ind i vinduet. Ret de blå tal, og tryk **Enter**. De grønne celler genberegnes. Kontrollér orange celler og de resultater, der afhænger af dem. **Gem ark** opretter en arbejdskopi, som indeholder hele originalfilen.
+Åbn gamle `.CAL`-filer fra SuperCalc 5.5 A, ret tal, og konvertér regnearket til Excel. **De understøttede formler regner videre i Excel.** Programmet kører lokalt på din Windows-pc og kræver hverken Excel eller det oprindelige SuperCalc.
 
-## Build both editions
+1. Pak den danske ZIP-fil ud i en fast mappe, og åbn `SuperCalc.exe`.
+2. Vælg **Åbn fil**, eller træk regnearket ind i vinduet. Vælg **Tilknyt .CAL**, hvis du vil åbne filerne med dobbeltklik. Bekræft valget, hvis Windows spørger.
+3. Ret et **blåt** tal, og tryk **Enter**. De **grønne** celler genberegnes. Med **Fortryd** kan du gendanne den tidligere værdi.
+4. Vælg **Gem til Excel** for at oprette en `.xlsx`-fil eller **Gem ark** for at arbejde videre i en `.scark`-kopi. Originalfilen bevares.
 
-Run the following in PowerShell from the repository root on 64-bit Windows with .NET Framework 4.8. The two ZIP files are written to `dist`.
+### Kompatibilitet og fortrolighed
+
+- Programmet genkender filsignaturen `SuperCalc90c`. Andre typer `.CAL`-filer kan være ulæselige.
+- **Orange celler** kan mangle data eller vise gamle resultater. Kontrollér datoer og de summer, der afhænger af disse celler. Formateringen kan afvige fra originalen.
+- En `.scark`-fil indeholder **hele det oprindelige regneark**, også efter rettelser. Brug fiktive data i offentlige fejlrapporter.
+- Begge udgaver er uden digital signatur. Følg jeres it-retningslinjer, hvis Windows viser en advarsel.
+
+## Build both editions / Byg begge udgaver
+
+Run these commands in PowerShell from the repository root on 64-bit Windows with .NET Framework 4.8. Both ZIP files are written to `dist`.
+
+Kør kommandoerne i PowerShell fra projektets rodmappe på 64-bit Windows med .NET Framework 4.8. Begge ZIP-filer gemmes i `dist`.
 
 ```powershell
 New-Item -Path .\dist -ItemType Directory -Force | Out-Null
