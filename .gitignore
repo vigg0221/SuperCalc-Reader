@@ -1,0 +1,29 @@
+# Regneark, sikkerhedskopier og eksporter
+*.[cC][aA][lL]
+*.[bB][aA][kK]
+*.[sS][cC][aA][rR][kK]
+*.[xX][lL][sS]*
+*.[cC][sS][vV]
+*.[oO][dD][sS]
+~$*
+
+# Lokale filer og programpakker
+.vs/
+.vscode/
+bin/
+obj/
+dist/
+build/
+outputs/
+work/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+*.log
+.env
+.env.*
+Thumbs.db
+Desktop.ini
