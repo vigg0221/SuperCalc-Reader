@@ -1,0 +1,36 @@
+﻿SuperCalc for Windows  |  Version 1.1  |  English
+
+Open a workbook
+1. In File Explorer, right-click the ZIP file and choose "Extract All".
+   Pick a permanent folder on your PC, such as Documents\SuperCalc.
+2. Open that folder and double-click SuperCalc-EN.exe.
+3. Choose "Open file…" and select your .CAL file.
+
+Menus and messages are in English. Text in your workbook stays in its
+original language.
+
+Open .CAL files by double-clicking (optional)
+Click "Associate .CAL" unless the button already says ".CAL associated".
+Double-click a .CAL file in File Explorer. If Windows asks, select
+"SuperCalc (English)" and click "Always".
+
+If another app opens the file, right-click it and choose "Open with" >
+"Choose another app". Select "SuperCalc (English)" and click "Always".
+If the app is missing, choose "Choose an app on your PC" and browse to
+SuperCalc-EN.exe. Keep the program in the same folder.
+
+Edit and save
+• Change a blue number and press Enter to recalculate the green cells.
+• Choose "Save workbook…" to create a .scark working copy. You can reopen
+  it with "Open file…". The copy contains the entire original file. Only
+  share it with people who are authorised to see the original.
+• Choose "Export to Excel…" to save an .xlsx file with supported formulas.
+• Your original .CAL file stays unchanged.
+
+Check your results
+This program has been tested with SuperCalc 5.5 A. Other files may use
+unsupported formulas. Orange cells may show old values or have missing
+data. Check the results before relying on them.
+
+The program is unsigned. If Windows displays a security warning or blocks
+the program, contact your IT team.

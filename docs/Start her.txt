@@ -1,0 +1,33 @@
+﻿SuperCalc til Windows  |  Version 1.1
+Dansk læser til gamle SuperCalc-regneark
+
+Første gang
+1. Højreklik på ZIP-filen i Stifinder, og vælg "Udpak alle".
+   Vælg en fast mappe på din pc, fx Dokumenter\SuperCalc.
+2. Åbn den udpakkede mappe, og dobbeltklik på SuperCalc.exe.
+3. Klik på "Tilknyt .CAL", hvis du vil bruge programmet til alle .CAL-filer.
+   Hvis der allerede står ".CAL tilknyttet", kan du springe dette trin over.
+4. Dobbeltklik på en .CAL-fil i Stifinder. Hvis Windows spørger, så
+   vælg SuperCalc og klik på "Altid".
+
+Hvis et andet program åbner filen, så højreklik på filen og vælg
+"Åbn med" > "Vælg en anden app" > "SuperCalc" > "Altid".
+Hvis SuperCalc ikke er på listen, vælg "Vælg en app på din pc", og find
+SuperCalc.exe i den udpakkede mappe. Lad programmet blive i mappen.
+
+Brug af regneark
+• Du kan også vælge "Åbn fil" i programmet uden at ændre standardappen.
+• Blå tal kan ændres. Tryk Enter for at genberegne de grønne celler.
+• "Gem ark" gemmer en .scark-arbejdskopi, som du kan åbne med "Åbn fil".
+  Kopien indeholder hele den oprindelige fil. Del den kun med personer,
+  der må se originalen.
+• "Gem til Excel" gemmer en .xlsx-fil med de oversatte formler.
+• Programmet ændrer ikke din oprindelige .CAL-fil.
+
+Godt at vide
+Programmet er afprøvet med SuperCalc 5.5 A. Andre filer kan indeholde
+formler, der ikke understøttes. Orange celler kan vise gamle værdier
+eller mangle data. Kontrollér resultater, før du bruger en kalkulation.
+
+Programmet er ikke digitalt signeret. Kontakt jeres IT-ansvarlige, hvis
+Windows viser en sikkerhedsadvarsel eller blokerer programmet.
